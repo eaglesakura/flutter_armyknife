@@ -1,0 +1,2 @@
+# skill-creator の quick_validate.py / package_skill が import yaml する。
+PyYAML==6.0.5

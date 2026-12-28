@@ -1,0 +1,14 @@
+{
+  "name": "flutter-armyknife",
+  "platform": "ubuntu",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "user": "ubuntu",
+  "install": "bash scripts/mise/cloud-agent-install.sh",
+  "start": "bash scripts/mise/cloud-agent-start.sh",
+  "repositoryDependencies": [
+    "github.com/eaglesakura/agent-skills"
+  ]
+}
